@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Derech Torah - Sabedoria Judaica para a Vida</title>
+    <meta name="description"
+        content="Um caminho estruturado para o estudo profundo de Torá, Halachá e Chassidut com aplicação prática na vida judaica.">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- SVG Definitions (Hidden) -->
+    <svg style="display: none;">
+        <symbol id="icon-book" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+            <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+        </symbol>
+        <symbol id="icon-scales" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="M16 16l3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1z"></path>
+            <path d="M2 16l3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1z"></path>
+            <path d="M7 21h10"></path>
+            <path d="M12 3v18"></path>
+            <path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"></path>
+        </symbol>
+        <symbol id="icon-flame" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path
+                d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.1.24-2.15.7-3.144a4.441 4.441 0 0 0 .8 2.644z">
+            </path>
+        </symbol>
+        <symbol id="icon-compass" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+            stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10"></circle>
+            <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon>
+        </symbol>
+        <symbol id="icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="20 6 9 17 4 12"></polyline>
+        </symbol>
+        <!-- New Icons for Resources Grid -->
+        <symbol id="icon-users" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+            <circle cx="9" cy="7" r="4"></circle>
+            <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+            <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+        </symbol>
+        <symbol id="icon-brain" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="M9.5 20c.8 0 1.5.5 1.5 1.5v.5h-2v-.5c0-1 .7-1.5 1.5-1.5z"></path>
+            <path d="M14.5 20c.8 0 1.5.5 1.5 1.5v.5h-2v-.5c0-1 .7-1.5 1.5-1.5z"></path>
+            <path
+                d="M12 17c0-3-2-5-2-5s-3 1-3 4c0 1.5 1.5 2 2 4 .5 1 .5 3 .5 3h5s0-2 .5-3c.5-2 2-2.5 2-4s-3-4-3-4-2 2-2 5z">
+            </path>
+        </symbol>
+        <symbol id="icon-video" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+            stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="23 7 16 12 23 17 23 7"></polygon>
+            <rect x="1" y="5" width="15" height="14" rx="2" ry="2"></rect>
+        </symbol>
+        <symbol id="icon-trophy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="M8 21h8"></path>
+            <path d="M12 17v4"></path>
+            <path d="M17 21H7"></path>
+            <path d="M7 4h10"></path>
+            <path d="M17 4v8a5 5 0 0 1-10 0V4"></path>
+            <path d="M7 4H3v6a5 5 0 0 0 5 4.5"></path>
+            <path d="M17 4h4v6a5 5 0 0 1-5 4.5"></path>
+        </symbol>
+        <symbol id="icon-calendar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+            stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+            <line x1="16" y1="2" x2="16" y2="6"></line>
+            <line x1="8" y1="2" x2="8" y2="6"></line>
+            <line x1="3" y1="10" x2="21" y2="10"></line>
+        </symbol>
+    </svg>
+</head>
+
+<body>
+
+    <!-- Background Effects -->
+    <div class="stars"></div>
+    <div class="glow-orb top-left"></div>
+    <div class="glow-orb bottom-right"></div>
+
+    <!-- Header -->
+    <header class="main-header">
+        <div class="container header-container">
+            <a href="#" class="logo">Derech<span class="text-gold">Torah</span>.</a>
+            <nav class="desktop-nav">
+                <ul>
+                    <li><a href="#pilares">Pilares</a></li>
+                    <li><a href="#como-funciona">Como Funciona</a></li>
+                    <li><a href="#planos">Planos</a></li>
+                </ul>
+            </nav>
+            <a href="cadastro.html" class="btn btn-outline glow-effect">Entrar na Lista</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- 1. Hero Section -->
+        <section class="hero-section">
+            <div class="container hero-content">
+                <h1 class="hero-title reveal-text">
+                    Um caminho de estudo.<br>
+                    <span class="text-gold italic">Uma vida com sentido.</span>
+                </h1>
+                <p class="hero-subtitle fade-up">
+                    Estudo guiado de Torá, Halachá e Chassidut para transformar seu cotidiano com base na sabedoria
+                    eterna da nossa tradição.
+                </p>
+                <div class="hero-cta fade-up delay-1">
+                    <a href="cadastro.html" class="btn btn-primary btn-lg glow-effect">Quero entrar no Derech Torah</a>
+                </div>
+            </div>
+            <div class="scroll-indicator fade-up delay-2">
+                <span class="mouse">
+                    <span class="wheel"></span>
+                </span>
+            </div>
+        </section>
+
+        <!-- 2. Section Transformação -->
+        <section class="transformation-section" id="transformacao">
+            <div class="container text-center">
+                <div class="transformation-box glass-panel fade-up">
+                    <h2 class="section-title italic">Imagine-se...</h2>
+                    <div class="transformation-lines">
+                        <p class="line fade-up delay-1">Estudando Torá com clareza e profundidade.</p>
+                        <p class="line fade-up delay-2">Entendendo as mitsvot com propósito real.</p>
+                        <p class="line fade-up delay-3">Vivendo sua rotina judaica com <span
+                                class="text-gold">conexão</span> e direção.</p>
+                    </div>
+                    <div class="transformation-conclusion fade-up delay-4">
+                        <p>Com o Derech Torah, o Judaísmo deixa de ser fragmentado ou apenas teórico — ele se torna
+                            vivo, integrado e transformador.</p>
+                        <a href="cadastro.html" class="btn btn-text mt-4">Quero trilhar esse caminho &rarr;</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2.5 New AI Section -->
+        <section class="ai-section" id="tecnologia">
+            <div class="container text-center">
+                <div class="ai-badge fade-up">
+                    <span class="sparkle">✨</span> Plataforma Líder em Estudo Judaico Digital
+                </div>
+                <h2 class="ai-title fade-up delay-1">
+                    Transforme seu Estudo da Torá<br>
+                    com <span class="text-highlight">Tecnologia de IA</span>
+                </h2>
+                <p class="ai-subtitle fade-up delay-2">
+                    A única plataforma que une o método tradicional chavruta com inteligência artificial avançada.<br>
+                    Estude mais, aprenda melhor, conecte-se profundamente.
+                </p>
+                <div class="ai-actions fade-up delay-3">
+                    <a href="cadastro.html" class="btn btn-primary btn-lg glow-effect">Começar Gratuitamente</a>
+                    <a href="#demo" class="btn btn-white btn-lg">Ver Demonstração</a>
+                </div>
+                <div class="ai-stats fade-up delay-4">
+                    <div class="stat-item">
+                        <span class="stat-number">12,000+</span>
+                        <span class="stat-label">Estudantes Ativos</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">45,000+</span>
+                        <span class="stat-label">Sessões Realizadas</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">98%</span>
+                        <span class="stat-label">Satisfação</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">150+</span>
+                        <span class="stat-label">Comunidades</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2.7 Resources Grid -->
+        <section class="resources-section">
+            <div class="container">
+                <div class="section-header text-center fade-up">
+                    <h2 class="section-title">Tudo que você precisa para estudar Torá</h2>
+                    <p class="subtitle max-w-2xl mx-auto">Recursos desenvolvidos especificamente para o aprendizado
+                        judaico autêntico</p>
+                </div>
+                <div class="resources-grid">
+                    <!-- Card 1 -->
+                    <div class="pillar-card glass-panel fade-up">
+                        <div class="icon-box">
+                            <svg class="icon">
+                                <use href="#icon-users" />
+                            </svg>
+                        </div>
+                        <h3>Pareamento Inteligente</h3>
+                        <p>IA conecta você com chavrutas ideais baseado em nível, interesses e disponibilidade</p>
+                    </div>
+                    <!-- Card 2 -->
+                    <div class="pillar-card glass-panel fade-up delay-1">
+                        <div class="icon-box">
+                            <svg class="icon">
+                                <use href="#icon-book" />
+                            </svg>
+                        </div>
+                        <h3>Biblioteca Completa</h3>
+                        <p>Acesso ilimitado a Torá, Mishná, Guemará e comentários clássicos autênticos</p>
+                    </div>
+                    <!-- Card 3 -->
+                    <div class="pillar-card glass-panel fade-up delay-2">
+                        <div class="icon-box">
+                            <svg class="icon">
+                                <use href="#icon-brain" />
+                            </svg>
+                        </div>
+                        <h3>Assistente IA Especializado</h3>
+                        <p>Explicações personalizadas, perguntas sugeridas e insights em tempo real</p>
+                    </div>
+                    <!-- Card 4 -->
+                    <div class="pillar-card glass-panel fade-up delay-3">
+                        <div class="icon-box">
+                            <svg class="icon">
+                                <use href="#icon-video" />
+                            </svg>
+                        </div>
+                        <h3>Sala de Estudo Virtual</h3>
+                        <p>Videochamadas integradas com textos sincronizados e chat em tempo real</p>
+                    </div>
+                    <!-- Card 5 -->
+                    <div class="pillar-card glass-panel fade-up delay-4">
+                        <div class="icon-box">
+                            <svg class="icon">
+                                <use href="#icon-trophy" />
+                            </svg>
+                        </div>
+                        <h3>Gamificação Motivadora</h3>
+                        <p>Conquistas, badges e sistema de níveis para manter você engajado</p>
+                    </div>
+                    <!-- Card 6 -->
+                    <div class="pillar-card glass-panel fade-up delay-5">
+                        <div class="icon-box">
+                            <svg class="icon">
+                                <use href="#icon-calendar" />
+                            </svg>
+                        </div>
+                        <h3>Agendamento Flexível</h3>
+                        <p>Calendário inteligente para coordenar sessões com seu chavrusa</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2.8 App Showcase (Bento Grid) -->
+        <section class="app-showcase" id="app">
+            <div class="container">
+                <div class="section-header text-center fade-up">
+                    <span class="overline">Conheça o Aplicativo</span>
+                    <h2 class="section-title">Interface Intuitiva e Moderna</h2>
+                    <p class="subtitle max-w-2xl mx-auto">Experiência de usuário cuidadosamente projetada para facilitar
+                        seu estudo</p>
+                </div>
+
+                <div class="app-tabs-container fade-up delay-1">
+                    <!-- Tabs Navigation -->
+                    <div class="app-tabs">
+                        <button class="tab-btn active" data-tab="dashboard">Dashboard</button>
+                        <button class="tab-btn" data-tab="ShiurSemanal">Shiur Semanal</button>
+                        <button class="tab-btn" data-tab="sala">Sala de Estudo</button>
+                        <button class="tab-btn" data-tab="chavruta">Estudo Chavruta</button>
+                        <button class="tab-btn" data-tab="QuizDiario">Quiz Diário
+                        </button>
+                        <button class="tab-btn" data-tab="painelEstudo">Painel de estudo </button>
+                    </div>
+
+                    <!-- Display Area -->
+                    <div class="app-display-area">
+                        <!-- Window Controls Decoration -->
+                        <div class="window-controls">
+                            <span class="control red"></span>
+                            <span class="control yellow"></span>
+                            <span class="control green"></span>
+                            <span class="window-title">Derech Torah App</span>
+                        </div>
+
+                        <!-- Tab Contents -->
+                        <div class="tab-content active" id="dashboard">
+                            <img src="assets/dashboard.png" alt="Dashboard Principal" loading="lazy">
+                        </div>
+                        <div class="tab-content" id="ShiurSemanal">
+                            <img src="assets/menu.png" alt="Shiur Semanal" loading="lazy">
+                        </div>
+                        <div class="tab-content" id="sala">
+                            <img src="assets/live.png" alt="Sala de Aula Virtual" loading="lazy">
+                        </div>
+                        <div class="tab-content" id="chavruta">
+                            <img src="assets/chavruta.png" alt="Sessão de Estudo Chavruta" loading="lazy">
+                        </div>
+                        <div class="tab-content" id="QuizDiario">
+                            <img src="assets/quiz.png" alt="Sistema de Quiz" loading="lazy">
+                        </div>
+                        <div class="tab-content" id="painelEstudo">
+                            <img src="assets/stats.png" alt="Painel de Estudo completo" loading="lazy">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Section Pilares -->
+        <section class="pillars-section" id="pilares">
+            <div class="container">
+                <div class="section-header text-center fade-up">
+                    <span class="overline">Fundamentos</span>
+                    <h2 class="section-title">Os Pilares do Programa</h2>
+                </div>
+                <div class="pillars-grid">
+                    <!-- Card 1 -->
+                    <div class="pillar-card glass-panel fade-up">
+                        <div class="icon-box">
+                            <svg class="icon">
+                                <use href="#icon-book" />
+                            </svg>
+                        </div>
+                        <h3>Torá com Profundidade</h3>
+                        <p>Entendimento real da Parashá, temas essenciais, Midrash e comentários clássicos dos
+                            nossos
+                            sábios.</p>
+                    </div>
+                    <!-- Card 2 -->
+                    <div class="pillar-card glass-panel fade-up delay-1">
+                        <div class="icon-box">
+                            <svg class="icon">
+                                <use href="#icon-scales" />
+                            </svg>
+                        </div>
+                        <h3>Halachá com Clareza</h3>
+                        <p>Leis práticas do dia a dia explicadas de forma didática, para você saber como agir em
+                            cada
+                            situação.</p>
+                    </div>
+                    <!-- Card 3 -->
+                    <div class="pillar-card glass-panel fade-up delay-2">
+                        <div class="icon-box">
+                            <svg class="icon">
+                                <use href="#icon-flame" />
+                            </svg>
+                        </div>
+                        <h3>Chassidut com Propósito</h3>
+                        <p>A alma do Judaísmo aplicada à sua vida emocional e espiritual. O "porquê" por trás da
+                            ação.
+                        </p>
+                    </div>
+                    <!-- Card 4 -->
+                    <div class="pillar-card glass-panel fade-up delay-3">
+                        <div class="icon-box">
+                            <svg class="icon">
+                                <use href="#icon-compass" />
+                            </svg>
+                        </div>
+                        <h3>Vida na Prática</h3>
+                        <p>Organização, rotina, intenção e crescimento constante. Transformando estudo em
+                            comportamento.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Section Como Funciona -->
+        <section class="how-it-works-section" id="como-funciona">
+            <div class="container">
+                <div class="section-header text-center fade-up">
+                    <span class="overline">Metodologia</span>
+                    <h2 class="section-title">Como Funciona na Prática</h2>
+                </div>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-panel">
+                            <h4>Aulas Semanais</h4>
+                            <p>Conteúdo novo toda semana com acesso vitalício para você ver e rever quando quiser.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-panel">
+                            <h4>Material de Apoio</h4>
+                            <p>PDFs exclusivos com resumos, fontes originais e exercícios de fixação.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-panel">
+                            <h4>Comunidade & Suporte</h4>
+                            <p>Sessões de perguntas e respostas ao vivo e grupo moderado para troca de experiências.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-panel">
+                            <h4>Estudo Progressivo</h4>
+                            <p>Um currículo desenhado para você avançar degrau por degrau, sem pular etapas.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Section O Que Você Encontra -->
+        <section class="features-section bg-darker">
+            <div class="container">
+                <div class="section-header text-center fade-up">
+                    <h2 class="section-title">O que o Derech Torah oferece</h2>
+                </div>
+                <div class="features-list">
+                    <div class="feature-item fade-up">
+                        <span class="check-icon"><svg class="icon-sm">
+                                <use href="#icon-check" />
+                            </svg></span>
+                        <p>Aulas organizadas por temas essenciais</p>
+                    </div>
+                    <div class="feature-item fade-up delay-1">
+                        <span class="check-icon"><svg class="icon-sm">
+                                <use href="#icon-check" />
+                            </svg></span>
+                        <p>Leis e conceitos com fontes e aplicações</p>
+                    </div>
+                    <div class="feature-item fade-up delay-2">
+                        <span class="check-icon"><svg class="icon-sm">
+                                <use href="#icon-check" />
+                            </svg></span>
+                        <p>PDF semanal com resumo e tarefas práticas</p>
+                    </div>
+                    <div class="feature-item fade-up delay-3">
+                        <span class="check-icon"><svg class="icon-sm">
+                                <use href="#icon-check" />
+                            </svg></span>
+                        <p>Aulas de Chassidut com base no Tanya</p>
+                    </div>
+                    <div class="feature-item fade-up delay-4">
+                        <span class="check-icon"><svg class="icon-sm">
+                                <use href="#icon-check" />
+                            </svg></span>
+                        <p>Comunidade privada e suporte rabínico</p>
+                    </div>
+                    <div class="feature-item fade-up delay-5">
+                        <span class="check-icon"><svg class="icon-sm">
+                                <use href="#icon-check" />
+                            </svg></span>
+                        <p>Sessões ao vivo com convidados especiais</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. Section Resultados -->
+        <section class="results-section">
+            <div class="container">
+                <div class="results-grid">
+                    <div class="results-text fade-right">
+                        <h2 class="section-title">Resultados Espirituais</h2>
+                        <ul class="results-list">
+                            <li>Clareza nas decisões do dia a dia</li>
+                            <li>Conexão real e sentida com D'us</li>
+                            <li>Estabilidade na prática religiosa</li>
+                            <li>Crescimento contínuo e estruturado</li>
+                            <li>Uma vida com mais propósito e paz interior</li>
+                        </ul>
+                    </div>
+                    <div class="results-visual glass-panel fade-left">
+                        <!-- Abstract Visual or Image Placeholder -->
+                        <div class="visual-placeholder">
+                            <span class="visual-text">Propósito &<br>Conexão</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. Section Depoimentos -->
+        <section class="testimonials-section bg-darker" id="depoimentos">
+            <div class="container">
+                <div class="section-header text-center fade-up">
+                    <h2 class="section-title">Histórias Reais</h2>
+                </div>
+                <div class="testimonials-grid">
+                    <div class="testimonial-card glass-panel fade-up">
+                        <div class="quote-mark">“</div>
+                        <p class="testimonial-text">Antes eu me sentia perdido. Agora estudo com consistência e
+                            sentido.
+                            Mudou minha casa.</p>
+                        <div class="testimonial-author">
+                            <span class="name">David S.</span>
+                            <span class="role">Aluno há 6 meses</span>
+                        </div>
+                    </div>
+                    <div class="testimonial-card glass-panel fade-up delay-1">
+                        <div class="quote-mark">“</div>
+                        <p class="testimonial-text">Me aproximei de Hashem como nunca antes. A profundidade das
+                            aulas é
+                            incrível e muito didática.</p>
+                        <div class="testimonial-author">
+                            <span class="name">Raquel M.</span>
+                            <span class="role">Aluna da primeira turma</span>
+                        </div>
+                    </div>
+                    <div class="testimonial-card glass-panel fade-up delay-2">
+                        <div class="quote-mark">“</div>
+                        <p class="testimonial-text">O Derech Torah transformou minha visão do Judaísmo. Deixou de
+                            ser um
+                            peso e virou alegria.</p>
+                        <div class="testimonial-author">
+                            <span class="name">Michel B.</span>
+                            <span class="role">Aluno Avançado</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 8. Section Planos -->
+        <section class="pricing-section" id="planos">
+            <div class="container">
+                <div class="section-header text-center fade-up">
+                    <h2 class="section-title">Escolha seu Caminho</h2>
+                </div>
+                <div class="pricing-grid">
+                    <!-- Plan 1 -->
+                    <div class="pricing-card glass-panel fade-up">
+                        <h3 class="plan-name">Essencial</h3>
+                        <div class="price">R$ 67<span class="period">/mês</span></div>
+                        <ul class="plan-features">
+                            <li>Acesso às aulas gravadas</li>
+                            <li>PDFs de resumo</li>
+                            <li>Suporte básico</li>
+                        </ul>
+                        <a href="cadastro.html" class="btn btn-outline full-width">Quero este</a>
+                    </div>
+                    <!-- Plan 2 (Featured) -->
+                    <div class="pricing-card glass-panel featured fade-up delay-1">
+                        <span class="badge-popular">Mais Popular</span>
+                        <h3 class="plan-name">Completo</h3>
+                        <div class="price">R$ 97<span class="period">/mês</span></div>
+                        <ul class="plan-features">
+                            <li><strong>Tudo do Essencial</strong></li>
+                            <li>Comunidade exclusiva</li>
+                            <li>Atualizações semanais</li>
+                            <li>Mentorias em grupo</li>
+                        </ul>
+                        <a href="cadastro.html" class="btn btn-primary full-width glow-effect">Quero o Completo</a>
+                    </div>
+                    <!-- Plan 3 -->
+                    <div class="pricing-card glass-panel fade-up delay-2">
+                        <h3 class="plan-name">Chai Plus</h3>
+                        <div class="price">R$ 180<span class="period">/mês</span></div>
+                        <ul class="plan-features">
+                            <li><strong>Tudo do Completo</strong></li>
+                            <li>Bônus exclusivos</li>
+                            <li>1 Sessão individual/mês</li>
+                            <li>Acesso prioritário</li>
+                        </ul>
+                        <a href="cadastro.html" class="btn btn-outline full-width">Quero este</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 9. FAQ -->
+        <section class="faq-section bg-darker" id="faq">
+            <div class="container">
+                <div class="section-header text-center fade-up">
+                    <h2 class="section-title">Perguntas Frequentes</h2>
+                </div>
+                <div class="faq-wrapper max-w-2xl mx-auto">
+                    <div class="faq-item glass-panel fade-up">
+                        <button class="faq-question">Preciso saber hebraico? <span class="toggle">+</span></button>
+                        <div class="faq-answer">
+                            <p>Não. Todo o conteúdo é ministrado em português. Quando usamos termos em hebraico,
+                                explicamos e traduzimos detalhadamente para que todos possam acompanhar.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item glass-panel fade-up delay-1">
+                        <button class="faq-question">Serve para iniciantes? <span class="toggle">+</span></button>
+                        <div class="faq-answer">
+                            <p>Sim! O método foi desenhado para criar uma base sólida. Começamos do essencial e
+                                aprofundamos gradualmente.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item glass-panel fade-up delay-2">
+                        <button class="faq-question">Como funciona a comunidade? <span class="toggle">+</span></button>
+                        <div class="faq-answer">
+                            <p>Temos um grupo exclusivo onde os alunos interagem, tiram dúvidas e compartilham seus
+                                progressos, tudo com moderação e foco no crescimento.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 10. CTA Final -->
+        <section class="cta-final-section" id="cta-final">
+            <div class="container text-center">
+                <h2 class="section-title h1 mb-4 fade-up">Pronto para caminhar com profundidade,<br>clareza e
+                    constância?</h2>
+                <p class="subtitle max-w-2xl mx-auto mb-8 fade-up delay-1">
+                    Junte-se a uma comunidade séria e inspirada em viver o Judaísmo como ele deve ser: com alma e
+                    direção.
+                </p>
+                <div class="fade-up delay-2">
+                    <a href="cadastro.html" class="btn btn-primary btn-xl glow-effect">Quero entrar no Derech Torah
+                        agora</a>
+                </div>
+                <p class="small-text mt-4 opacity-70 fade-up delay-3">Garantia de 7 dias incondicional.</p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="main-footer">
+        <div class="container footer-content">
+            <div class="footer-logo">Derech<span class="text-gold">Torah</span>.</div>
+            <p class="copyright">&copy; 2024 Derech Torah. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <a href="#" class="scroll-to-top" id="scrollTopBtn" aria-label="Voltar ao topo">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="18 15 12 9 6 15"></polyline>
+        </svg>
+    </a>
+
+    <!-- GSAP Libraries -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>

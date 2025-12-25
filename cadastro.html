@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro - Derech Torah</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="ai_section.css">
+    <style>
+        /* Page-specific styles for Registration */
+        .registration-page {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .registration-main {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 8rem 2rem 4rem;
+            position: relative;
+        }
+
+        .registration-form-container {
+            width: 100%;
+            max-width: 500px;
+            background: rgba(10, 10, 10, 0.6);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 1.5rem;
+            padding: 2.5rem;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-label {
+            display: block;
+            color: var(--color-text-muted);
+            font-size: 0.9rem;
+            margin-bottom: 0.5rem;
+            font-weight: 500;
+        }
+
+        .form-input {
+            width: 100%;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 0.75rem;
+            padding: 0.875rem 1rem;
+            color: var(--color-white);
+            font-family: 'Inter', sans-serif;
+            transition: all 0.3s ease;
+        }
+
+        .form-input:focus {
+            outline: none;
+            border-color: var(--color-gold);
+            background: rgba(255, 255, 255, 0.08);
+            box-shadow: 0 0 0 2px rgba(212, 175, 55, 0.2);
+        }
+
+        .form-submit-btn {
+            width: 100%;
+            padding: 1rem;
+            font-size: 1rem;
+            margin-top: 1rem;
+        }
+    </style>
+</head>
+
+<body class="registration-page">
+    <div class="background-effects">
+        <div class="circle circle-1"></div>
+        <div class="circle circle-2"></div>
+        <div class="noise-overlay"></div>
+    </div>
+
+    <!-- Header -->
+    <header class="main-header glass-header">
+        <div class="container header-content">
+            <a href="index.html" class="logo">Derech<span class="text-gold">Torah</span>.</a>
+            <a href="index.html" class="nav-link">Voltar ao Início</a>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="registration-main">
+        <div class="registration-form-container fade-up">
+            <div class="text-center mb-8">
+                <h1 class="h3 text-white mb-2">Garanta sua Vaga</h1>
+                <p class="text-muted">Preencha seus dados para receber o acesso.</p>
+            </div>
+
+            <form action="https://formsubmit.co/herberton.dev@gmail.com" method="POST">
+                <!-- Config Fields -->
+                <input type="hidden" name="_subject" value="Novo Cadastro - Derech Torah">
+                <input type="hidden" name="_next" value="http://localhost:3000/index.html">
+                <!-- In production change this URL -->
+                <input type="hidden" name="_captcha" value="false">
+
+                <div class="form-group">
+                    <label for="name" class="form-label">Nome Completo</label>
+                    <input type="text" id="name" name="name" class="form-input" required placeholder="Seu nome">
+                </div>
+
+                <div class="form-group">
+                    <label for="email" class="form-label">E-mail</label>
+                    <input type="email" id="email" name="email" class="form-input" required placeholder="seu@email.com">
+                </div>
+
+                <div class="form-group">
+                    <label for="whatsapp" class="form-label">WhatsApp</label>
+                    <input type="tel" id="whatsapp" name="whatsapp" class="form-input" required
+                        placeholder="(11) 99999-9999">
+                </div>
+
+                <div class="form-group">
+                    <label for="nivel" class="form-label">Nível de Hebraico/Torah</label>
+                    <select id="nivel" name="nivel" class="form-input">
+                        <option value="iniciante">Iniciante</option>
+                        <option value="intermediario">Intermediário</option>
+                        <option value="avancado">Avançado</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="btn btn-primary form-submit-btn glow-effect">QUERO ENTRAR AGORA</button>
+            </form>
+
+            <div class="text-center mt-6">
+                <p class="small-text opacity-70">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                        style="display:inline; vertical-align:middle">
+                        <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                        <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                    </svg>
+                    Seus dados estão 100% seguros.
+                </p>
+            </div>
+        </div>
+    </main>
+
+    <footer class="main-footer">
+        <div class="container footer-content text-center">
+            <p class="copyright">&copy; 2024 Derech Torah.</p>
+        </div>
+    </footer>
+
+    <!-- GSAP (Just for simple animations if needed, or simple css fade-up) -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script>
+        // Simple Fade Up Animation on Load
+        gsap.from(".fade-up", {
+            y: 30,
+            opacity: 0,
+            duration: 0.8,
+            ease: "power3.out",
+            delay: 0.2
+        });
+    </script>
+</body>
+
+</html>
